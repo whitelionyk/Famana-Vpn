@@ -1,0 +1,6 @@
+{
+  "name": "Famana Sv — VPN",
+  "description": "Interfaz web de conexión segura, selección de servidores y monitoreo de tráfico en tiempo real para Famana VPN.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
